@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778676739648,
+      "tag": "0000_heavy_loners",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1778676877927,
+      "tag": "0001_sharp_kree",
+      "breakpoints": true
+    }
+  ]
+}
